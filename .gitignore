@@ -1,0 +1,23 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.ruff_cache/
+
+# Local downloaded/cached market data & artifacts
+data/cache/
+*.parquet
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/settings.json
